@@ -1,4 +1,3 @@
-
 🎙️ tuiTTS — Biến Mọi Cuốn Sách Thành Audiobook Đa Giọng Chuẩn AI
 
 Đừng chỉ đọc sách bằng một giọng đọc vô hồn nữa. tuiTTS mang đến trải nghiệm nghe sách sống động như kịch truyền thanh: AI tự phân vai người kể và nhân vật, nhận diện giới tính, thấu hiểu từng cung bậc cảm xúc và xuất ra file âm thanh chất lượng cao ngay trên chiếc điện thoại Android của bạn.
@@ -28,3 +27,5 @@
 • AI & TTS Providers: Tích hợp sẵn ElevenLabs, OpenAI (tts-1-hd), Azure Speech, cùng tùy chọn chạy mô hình ngôn ngữ cục bộ (Qwen2 / Phi-3 INT4 qua ONNX) và Piper TTS.
 
 download
+
+https://github.com/dinoking-iot/tuiTTS/releases/tag/tuiTTS0.2.0
