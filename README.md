@@ -28,4 +28,4 @@
 
 download
 
-https://github.com/dinoking-iot/tuiTTS/releases/tag/tuiTTS0.2.0
+https://github.com/dinoking-iot/tuiTTS/releases/tag/tuiTTS0.2.1
