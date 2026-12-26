@@ -2,7 +2,11 @@
 
 Đừng chỉ đọc sách bằng một giọng đọc vô hồn nữa. tuiTTS mang đến trải nghiệm nghe sách sống động như kịch truyền thanh: AI tự phân vai người kể và nhân vật, nhận diện giới tính, thấu hiểu từng cung bậc cảm xúc và xuất ra file âm thanh chất lượng cao ngay trên chiếc điện thoại Android của bạn.
 
+---
+
 ✨ Tại sao bạn sẽ thích tuiTTS?
+
+---
 
 • 🎭 Phân vai tự động & Đồng nhất: AI tự động bóc tách lời người dẫn chuyện và câu thoại nhân vật (hỗ trợ đa dạng dấu ngoặc như "…", “…”, «…», 「…」), đoán giới tính và gán giọng đọc cố định xuyên suốt cả tác phẩm.
 
@@ -18,13 +22,19 @@
 
 • ⚡ Sức mạnh từ Rust Core + Hybrid AI: Toàn bộ lõi xử lý phân tích và trộn âm được viết bằng Rust biên dịch native (.so) cho tốc độ siêu nhanh trên Android. Kết hợp linh hoạt giữa Cloud TTS (ElevenLabs, OpenAI, Azure) cho chất lượng đỉnh cao và Local TTS/LLM (Piper, ONNX) để chạy offline miễn phí.
 
+---
+
 🛠️ Công nghệ cốt lõi
+
+---
 
 • Core Engine: Rust (libtuitts_core.so giao tiếp qua JNI) đảm nhiệm trích xuất văn bản, phân tích ngữ cảnh, điều phối TTS và mix âm thanh.
 
 • Android UI & Media: Kotlin, Jetpack Compose hiện đại, Media3 Player và MediaCodec để xử lý âm thanh mượt mà.
 
 • AI & TTS Providers: Tích hợp sẵn ElevenLabs, OpenAI (tts-1-hd), Azure Speech, cùng tùy chọn chạy mô hình ngôn ngữ cục bộ (Qwen2 / Phi-3 INT4 qua ONNX) và Piper TTS.
+
+---
 
 download
 
