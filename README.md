@@ -3,7 +3,7 @@
 <p>
 <img src="https://img.shields.io/badge/Platform-Android_App-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Platform" />
 <img src="https://img.shields.io/badge/Core-Rust_%2B_Kotlin_Compose-DEA584?style=for-the-badge&logo=rust&logoColor=white" alt="Core" />
-<img src="https://img.shields.io/badge/Version-v0.2.1-blue?style=for-the-badge" alt="Version" />
+<img src="https://img.shields.io/badge/Version-v0.2.2-blue?style=for-the-badge" alt="Version" />
 <img src="https://img.shields.io/badge/TTS-Hybrid_Cloud_%2B_Offline-4EAA25?style=for-the-badge" alt="TTS" />
 <img src="https://img.shields.io/badge/Export-FLAC_%7C_M4A_%7C_WAV-orange?style=for-the-badge" alt="Export" />
 </p>
